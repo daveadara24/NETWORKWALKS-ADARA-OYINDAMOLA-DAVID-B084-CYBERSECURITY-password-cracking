@@ -30,3 +30,19 @@ To do this locally on Kali Linux, save the extracted hash into a text file named
 Open your terminal and run:
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt pdfhash.txt
+
+###CHEAT SHEET
+
+# Navigate to the downloads directory
+cd ~/Downloads
+
+# Crack the hash using John the Ripper and rockyou.txt
+john --wordlist=/usr/share/wordlists/rockyou.txt pdfhash.txt
+
+# Display the cracked password
+john --show pdfhash.txt
+
+<img width="1328" height="677" alt="Screenshot 2026-12-06 081020" src="https://github.com/user-attachments/assets/3b107ba9-f2df-4077-9932-bdf74848322b" />
+<img width="1274" height="682" alt="Screenshot 2026-12-06 080955" src="https://github.com/user-attachments/assets/d423340d-a6fb-4b9b-aa7d-9ace9650ed1e" />
+<img width="997" height="720" alt="Screenshot 2026-12-06 080759" src="https://github.com/user-attachments/assets/947bf285-868b-4b41-bb0a-3b60501a366f" />
+<img width="1362" height="696" alt="Screenshot 2026-12-06 081337" src="https://github.com/user-attachments/assets/017e5828-24f6-4698-932c-b2c982ed0408" />
