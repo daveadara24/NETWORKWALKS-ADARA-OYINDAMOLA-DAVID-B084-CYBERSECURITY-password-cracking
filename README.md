@@ -27,8 +27,14 @@ As an alternative to local cracking, you can use the NetworkWalks Password Crack
 ### Step 3: Cracking Locally with John the Ripper
 To do this locally on Kali Linux, save the extracted hash into a text file named `pdfhash.txt`. Then, run John the Ripper using the `rockyou.txt` wordlist.
 
+<img width="1362" height="696" alt="Screenshot 2026-12-06 081337" src="https://github.com/user-attachments/assets/66385ecb-0b79-4bf4-8859-da41d927a7ea" />
+<img width="1328" height="677" alt="Screenshot 2026-12-06 081020" src="https://github.com/user-attachments/assets/a8313d02-80db-412b-9212-839f8519998a" />
+<img width="1274" height="682" alt="Screenshot 2026-12-06 080955" src="https://github.com/user-attachments/assets/f30dc523-ac3d-4233-acaf-c493b89c9c6f" />
+<img width="997" height="720" alt="Screenshot 2026-12-06 080759" src="https://github.com/user-attachments/assets/f154765c-151a-40b8-9eb1-b3ee9e72a9e3" />
+
+
 Open your terminal and run:
-```bash'''
+```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt pdfhash.txt
 
 ###CHEAT SHEET
